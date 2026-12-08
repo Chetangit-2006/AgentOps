@@ -30,3 +30,6 @@ frontend/dist/
 # Local backup files
 *.backup
 *.accidental-backup
+
+# Theme backup files
+*.theme-backup

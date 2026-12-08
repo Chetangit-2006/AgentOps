@@ -886,3 +886,143 @@ button:focus-visible,
     gap: 8px;
   }
 }
+/* =========================================
+   AGENTOPS — IVORY & FOREST GREEN THEME
+   ========================================= */
+
+:root {
+  color: #26352f;
+  background: #F5F2EA;
+  font-family: "DM Sans", sans-serif;
+}
+
+body {
+  background: #F5F2EA;
+  color: #26352f;
+}
+
+.app-shell {
+  background: #F5F2EA;
+  color: #26352f;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #183B32;
+  border-color: #24483E;
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #A3A995, #718675);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+}
+
+.nav-item.active {
+  background: #315548;
+  border-color: #527363;
+  color: #FFFFFF;
+}
+
+.nav-item:focus-visible {
+  outline-color: #A3A995;
+}
+
+/* Page headings and accents */
+.eyebrow {
+  color: #527363;
+}
+
+.refresh-button:hover {
+  color: #183B32;
+  border-color: #A3A995;
+  background: #EAEDE4;
+}
+
+/* Cards and panels */
+.metric-card,
+.panel {
+  background: #FFFFFF;
+  border-color: #E6E3DA;
+}
+
+.metric-icon {
+  color: #183B32;
+  background: #E9EEE8;
+}
+
+.metric-icon.green {
+  color: #387456;
+  background: #E8F1E9;
+}
+
+.metric-icon.red {
+  color: #C05252;
+  background: #F9ECE9;
+}
+
+/* Evaluation quality */
+.quality-number {
+  color: #26352f;
+}
+
+.quality-number span {
+  color: #527C61;
+}
+
+/* Progress bars */
+.progress-fill {
+  background: linear-gradient(90deg, #183B32, #668675);
+}
+
+.method-progress-fill.exact-tone,
+.comparison-fill.exact-tone {
+  background: #718675;
+}
+
+.method-progress-fill.semantic-tone,
+.comparison-fill.semantic-tone {
+  background: #3D785A;
+}
+
+.method-progress-fill.judge-tone,
+.comparison-fill.judge-tone {
+  background: #A3A995;
+}
+
+/* System status */
+.system-icon {
+  color: #315548;
+  background: #E9EEE8;
+}
+
+/* Inputs and focus states */
+textarea:focus,
+input:focus,
+select:focus {
+  border-color: #718675;
+  box-shadow: 0 0 0 3px rgba(113, 134, 117, 0.14);
+}
+
+button:focus-visible {
+  outline-color: #718675;
+}
+
+/* Primary action */
+.run-evaluation-button {
+  background: linear-gradient(135deg, #183B32, #315548);
+  color: #FFFFFF;
+}
+
+.run-evaluation-button:hover {
+  background: linear-gradient(135deg, #24483E, #3D6655);
+}
+
+/* Tables and supporting text */
+.id-cell {
+  color: #315548;
+}
+
+::selection {
+  background: #D8E2D5;
+  color: #183B32;
+}
