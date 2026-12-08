@@ -4,7 +4,29 @@
 
 AgentOps is a platform designed to evaluate AI agent responses, run reusable test cases, and monitor evaluation performance. It provides multiple evaluation methods to help developers understand whether an AI system is producing reliable and relevant outputs.
 
+
+AgentOps helps developers evaluate AI-generated outputs by comparing expected and actual responses using exact matching, semantic similarity, and AI-based judging. It also provides reusable test cases, automated test execution, evaluation history, and performance metrics to help assess the reliability of AI-powered applications.
+
+
 The project combines a **FastAPI backend**, a **React and TypeScript frontend**, and **SQLite** for storing evaluation data.
+
+
+## Dashboard Preview
+
+### Overview
+![AgentOps Overview](docs/screenshots/overview.png)
+
+### Evaluations
+![Evaluation Dashboard](docs/screenshots/evaluations.png)
+
+### Monitoring
+![Monitoring Dashboard](docs/screenshots/monitoring.png)
+
+### Test Case Management
+![Test Cases](docs/screenshots/test-cases.png)
+
+### Automated Test Runs
+![Test Runs](docs/screenshots/test-runs.png)
 
 ## Key Features
 
